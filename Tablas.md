@@ -1,6 +1,6 @@
 ### catEncuestaSinAdmisionPlanilla
 
-* plaId[**int**] : id de planilla
+* plaId [**int**] : id de planilla
 * plaFechaPlanilla [**datetime**]: fecha de la planilla
 * usrId [**smallint**] : id de usuario de protur
 * csId [**int**] : id de centro de salud
