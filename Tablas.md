@@ -1,47 +1,47 @@
 ### catEncuestaSinAdmisionPlanilla
 
-* plaId : id de planilla
-* plaFechaPlanilla : fecha de la planilla
-* usrId : id de usuario de protur
-* csId : id de centro de salud
-* encuestadorId : id de encuestador de protur
+* plaId[**int**] : id de planilla
+* plaFechaPlanilla [**datetime**]: fecha de la planilla
+* usrId [**smallint**] : id de usuario de protur
+* csId [**int**] : id de centro de salud
+* encuestadorId [**int**] : id de encuestador de protur
 
 ###catEncuestaSinAdmisionCausa
 
-* causaId : id de causa
-* causaNombre : nombre de la causa
+* causaId [**int**] : id de causa
+* causaNombre [**varchar(100)**] : nombre de la causa
 
 ### catEncuestaSinAdmisionDerivado (ahora es programado)
 
-* derId : id de derivado (existe en el código como programado)
-* Descripcion : descripción
+* derId [**int**] : id de derivado (existe en el código como programado)
+* Descripcion [**varchar(5)**] : descripción
 
 ### catEncuestaSinAdmisionEncuestador
 
-* encuestadorId : id de encuestador
-* encuestadorApyNom : nombre y apellido
-* encuestadorDoc : documento de encuestador
-* csId : el centro de salud al que está asignado el encuestador
+* encuestadorId [**int**] : id de encuestador
+* encuestadorApyNom [**varchar(80)**] : nombre y apellido
+* encuestadorDoc [**int**] : documento de encuestador
+* csId [**int**] : el centro de salud al que está asignado el encuestador
 
 ### catEncuestaSinAdmisionPersona
 
-* encId : id de la tabla
-* pacId : id de paciente
-* encCausa : clave foránea de la causa, apunta al id de causas
-* plaId : id de planilla
+* encId [**int**] : id de la tabla
+* pacId [**bigint**] : id de paciente
+* encCausa [**int**] : clave foránea de la causa, apunta al id de causas
+* plaId [**int**] : id de planilla
 
 ### catEncuestaSinadmisionPersonaEspecialidad
 
-* peId : id de tabla
-* encId : id del encuestado
-* espId : id de especialidad
-* programado : si o no según es programado o no
-* atendidoLocal : si o no según es atendido local o no
-* programadoEn : centro de salud donde se programa
-* programadoCuando : fecha en la que se programa
-* interconsulta : si o no según es interconsulta o no
-* derivado : si viene derivado de otro centro de salud
-* comentario : comentario
+* peId [**int**] : id de tabla
+* encId [**int**] : id del encuestado
+* espId [**smallint**] : id de especialidad
+* programado [**int**] : si o no según es programado o no
+* atendidoLocal [**smallint**] : si o no según es atendido local o no
+* programadoEn [**int**] : centro de salud donde se programa
+* programadoCuando [**datetime**] : fecha en la que se programa
+* interconsulta [**smallint**] : si o no según es interconsulta o no
+* derivado [**smallint**] : si viene derivado de otro centro de salud
+* comentario [**varchar(MAX)**] : comentario
 
 ### catTurno
 
