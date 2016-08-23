@@ -45,25 +45,25 @@
 
 ### catTurno
 
-* turId	**bigint** : id de turno
-* aghId	**int** : id de catAgendaHorario
-* turFecha **datetime** : fecha de turno
-* turEsProgramado **bit** : si el turno ha sido programado 
-* pacId **bigint** : id del paciente (f)
-* tipoId **smallint** : tipo de turno (f) (admisionado, disponible, ortorgado o bloqueado)
-* turEsSobreturno **bit** : si es sobreturno o no
-* tipoId_Admision **smallint** : tipo de admisión (f) (admisionado, atendido por profesional, no atendido... etc)
-* turHoraAtendido **datetime** : fecha y hora de atención
-* turTipoAtencion **smallint** : 
-* turPrimUlt **varchar(2)** : si la visita del paciente fue primera vez o ulterior
-* csId	**int** : id centro de salud (f)
-* tmbId	**int** : id tipo motivo bloqueo (f)
-* turControlEmbarazo **bit** : si va por un control de embarazo o no 
-* turFechaAdmisionado **datetime** : fecha y hora con la que se admisiona
-* turTiempoDeEspera **int** : cantidad de minutos entre un turno y otro 
-* turFechaInicioAtencion **datetime** :  fecha y hora en la que se comienza a atender a la persona (cuando pasa a atendido profesional)
-* turFechaFinAtencion **datetime** : cuando finaliza la atención de un paciente y se atiende el siguiente
-* turTiempoAtencion **int** : el tiempo total atendido
-* turPrioridad	**varchar(20)** : prioridad asignada al paciente
-* tbmId	**int** : turnos bloqueos masivos
-* turProgramado	**bit** : pone un 1 si va "hoy" y se setea para "mañana"
+* turId	[**bigint**] : id de turno
+* aghId	[**int**] : id de catAgendaHorario
+* turFecha [**datetime**] : fecha de turno
+* turEsProgramado [**bit**] : si el turno ha sido programado 
+* pacId [**bigint** : id del paciente (f)
+* tipoId [**smallint**] : tipo de turno (f) (admisionado, disponible, ortorgado o bloqueado)
+* turEsSobreturno [**bit**] : si es sobreturno o no
+* tipoId_Admision [**smallint**] : tipo de admisión (f) (admisionado, atendido por profesional, no atendido... etc)
+* turHoraAtendido [**datetime**] : fecha y hora de atención
+* turTipoAtencion [**smallint**] : 
+* turPrimUlt [**varchar(2)**] : si la visita del paciente fue primera vez o ulterior
+* csId	[**int**] : id centro de salud (f)
+* tmbId	[**int**] : id tipo motivo bloqueo (f)
+* turControlEmbarazo [**bit**] : si va por un control de embarazo o no 
+* turFechaAdmisionado [**datetime**] : fecha y hora con la que se admisiona
+* turTiempoDeEspera [**int**] : cantidad de minutos entre un turno y otro 
+* turFechaInicioAtencion [**datetime**] :  fecha y hora en la que se comienza a atender a la persona (cuando pasa a atendido profesional)
+* turFechaFinAtencion [**datetime**] : cuando finaliza la atención de un paciente y se atiende el siguiente
+* turTiempoAtencion [**int**] : el tiempo total atendido
+* turPrioridad	[**varchar(20)**] : prioridad asignada al paciente
+* tbmId	[**int**] : turnos bloqueos masivos
+* turProgramado	[**bit**] : pone un 1 si va "hoy" y se setea para "mañana"
