@@ -1,1 +1,3 @@
-Welcome to the GeDoc wiki!
+# GeDoc Wiki
+
+[Descripción de Tablas](https://github.com/infomsp/GeDoc/wiki/Tablas)
