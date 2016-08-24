@@ -94,3 +94,14 @@
 * perAntiguedadAniosVacaciones [**smallint**] :
 * perAntiguedadMesesVacaciones [**smallint**] :
 * perAntiguedadDiasVacaciones [**smallint**] :
+
+### catAgenda
+
+* agId [**int**] : id de la tabla
+* perId [**int**] : id de persona
+* conId [**int**] :
+* csId [**int**] : id centro de salud
+* espId [**smallint**] : id de especialidad
+* agDuracion [**tinyint**] :
+* agSobreturnos [**tinyint**] :
+* agActivo [**bit**] :
