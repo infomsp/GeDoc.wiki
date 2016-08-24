@@ -67,3 +67,30 @@
 * turPrioridad	[**varchar(20)**] : prioridad asignada al paciente
 * tbmId	[**int**] : turnos bloqueos masivos
 * turProgramado	[**bit**] : pone un 1 si va "hoy" y se setea para "mañana"
+
+
+### catPersona
+
+* perId	[**int**] :
+* perPadron [**bigint**] :
+* perApellidoyNombre [**varchar(150)**]	:
+* tipoIdSexo [**smallint**] :
+* perFechaNacimiento [**datetime**] :
+* provId [**smallint**]	:
+* perDNI [**int**] :
+* perCUIL [**varchar(13)**] :
+* perTelefono [**varchar(50)**]	:
+* perCelular [**varchar(50)**] :
+* perEmail [**varchar(80)**] :
+* perEsContratado [**bit**] :
+* perAntiguedadAnios [**smallint**] :
+* perAntiguedadMeses [**smallint**] :
+* perAntiguedadDias [**smallint**] :
+* secId	[**smallint**] :
+* perObservaciones [** varchar(250) **]	:
+* perAntiguedadAniosPago [**smallint**]	:
+* perAntiguedadMesesPago [**smallint**] :
+* perAntiguedadDiasPago [**smallint**] :
+* perAntiguedadAniosVacaciones [**smallint**] :
+* perAntiguedadMesesVacaciones [**smallint**] :
+* perAntiguedadDiasVacaciones [**smallint**] :
