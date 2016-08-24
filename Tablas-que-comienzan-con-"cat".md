@@ -71,17 +71,17 @@
 
 ### catPersona
 
-* perId	[**int**] :
+* perId	[**int**] : id de persona
 * perPadron [**bigint**] :
-* perApellidoyNombre [**varchar(150)**]	:
-* tipoIdSexo [**smallint**] :
-* perFechaNacimiento [**datetime**] :
+* perApellidoyNombre [**varchar(150)**]	: nombre y apellido
+* tipoIdSexo [**smallint**] : id de sexo
+* perFechaNacimiento [**datetime**] : fecha de nacimiento
 * provId [**smallint**]	:
-* perDNI [**int**] :
-* perCUIL [**varchar(13)**] :
-* perTelefono [**varchar(50)**]	:
-* perCelular [**varchar(50)**] :
-* perEmail [**varchar(80)**] :
+* perDNI [**int**] : documento de identidad
+* perCUIL [**varchar(13)**] : cuil
+* perTelefono [**varchar(50)**]	: teléfono fijo
+* perCelular [**varchar(50)**] : teléfono móvil
+* perEmail [**varchar(80)**] : casilla de correo electrónico
 * perEsContratado [**bit**] :
 * perAntiguedadAnios [**smallint**] :
 * perAntiguedadMeses [**smallint**] :
